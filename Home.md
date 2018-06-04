@@ -18,4 +18,4 @@ Here is a quick overview of the install process.
 
 **.NET Bio**
 
-A copy of Bio.dll from .NET Bio ([Version 1.0](https://bio.codeplex.com/releases/view/74962), Oct 12 2011) is distributed with this installation. .NET Bio is available under the Apache License, Version 2.0. Please visit the Net Bio Codeplex project page ([https://github.com/dotnetbio/bio](https://github.com/dotnetbio/bio)) for more information.
+A copy of Bio.dll from .NET Bio ([Version 1.0](https://bio.codeplex.com/releases/view/74962), Oct 12 2011) is distributed with this installation. .NET Bio is available under the Apache License, Version 2.0. Please visit the [.NET Bio project page](https://github.com/dotnetbio/bio) for more information.
