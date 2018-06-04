@@ -1,5 +1,3 @@
-# Pre-formatted BLAST Databases
-
 Pre-formatted BLAST databases for NCBI UniVec and UniVec_Core (a subset of the full UniVec) are provided below. From
 their [website](http://www.ncbi.nlm.nih.gov/VecScreen/UniVec.html):
 
